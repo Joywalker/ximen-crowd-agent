@@ -1,0 +1,6 @@
+# 金鑰與暫存檔不要上傳
+.env
+*.key
+__pycache__/
+.ipynb_checkpoints/
+*.db
