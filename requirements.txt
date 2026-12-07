@@ -1,0 +1,7 @@
+pandas
+matplotlib
+lightgbm
+google-genai
+gradio
+requests
+xlrd
